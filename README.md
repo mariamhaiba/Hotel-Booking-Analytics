@@ -51,6 +51,7 @@ Year.
 Hotel Type.
 
 ## 📷 Dashboard Preview
+![Hotel Booking Dashboard](Hotel%20Booking%20Dashboard.jpg)
 
 ## 💡 Key Insights
 The overall cancellation rate is approximately 62.96%.
@@ -58,19 +59,6 @@ Online Travel Agents represent the largest booking market segment.
 Non-refundable bookings have a significantly lower cancellation rate.
 City Hotels have a higher Average Daily Rate than Resort Hotels.
 Revenue shows noticeable seasonal fluctuations throughout the year.
-📷 Dashboard Preview
-
-## 📁 Repository Structure
-Hotel-Booking-Analytics/
-│
-├── README.md
-├── Hotel_Booking_Dashboard.xlsx
-│
-├── images/
-│   └── hotel-booking-dashboard.png
-│
-└── data/
-    └── hotel_booking_cleaned.xlsx
     
 ## 📚 Dataset
 The project uses hotel booking data covering the period from 2015 to 2017.
